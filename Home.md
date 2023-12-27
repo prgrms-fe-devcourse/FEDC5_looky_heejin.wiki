@@ -24,7 +24,6 @@
 | <img src="https://github.com/SoJuSo.png" /> | <img src="https://github.com/joyswim.png" /> | <img src="https://github.com/OhWonJu.png" /> | <img src="https://github.com/hellosonic-r.png" /> |
 
 ---
-
 ## 프로젝트 시작하기
 
 ```
@@ -34,4 +33,7 @@ npm run dev
 ```
 
 ## 팀 문화 & 컨벤션
-[Convention 위키](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/wiki/Convention)
+[looky Convention 위키](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/wiki/Convention)
+
+## 기획서
+[looky 기획서 위키](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
