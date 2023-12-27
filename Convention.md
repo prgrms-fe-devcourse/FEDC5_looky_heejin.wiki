@@ -265,19 +265,19 @@ Fix인 경우 작성 예시 :  `git commit -m 'fix: 로그인 기능 수정` << 
 
 - 참고할만한 애자일 방법론 템플릿
     
-    [[Calendar](https://www.notion.so/888a57b8a94f450ba65fae015c90d772?pvs=21)](https://www.notion.so/888a57b8a94f450ba65fae015c90d772?pvs=21)
+    [Calendar](https://www.notion.so/888a57b8a94f450ba65fae015c90d772?pvs=21)
     
-    [[Roadmap](https://www.notion.so/9284d7884121464380d03d4694bcac3c?pvs=21)](https://www.notion.so/9284d7884121464380d03d4694bcac3c?pvs=21)
+    [Roadmap](https://www.notion.so/9284d7884121464380d03d4694bcac3c?pvs=21)
     
-    [[Proyectos](https://www.notion.so/c12110fba6ac45f882c1a7e6a584f695?pvs=21)](https://www.notion.so/c12110fba6ac45f882c1a7e6a584f695?pvs=21)
+    [Proyectos](https://www.notion.so/c12110fba6ac45f882c1a7e6a584f695?pvs=21)
     
-    [[Features](https://www.notion.so/98e8cb51126c46939d9a963c2d77586c?pvs=21)](https://www.notion.so/98e8cb51126c46939d9a963c2d77586c?pvs=21)
+    [Features](https://www.notion.so/98e8cb51126c46939d9a963c2d77586c?pvs=21)
     
-    [[Sprints](https://www.notion.so/1a64144412104d7fae0fbeccd56927b8?pvs=21)](https://www.notion.so/1a64144412104d7fae0fbeccd56927b8?pvs=21)
+    [Sprints](https://www.notion.so/1a64144412104d7fae0fbeccd56927b8?pvs=21)
     
-    [[User stories](https://www.notion.so/74aaf89ad94d4adf97ec19ccb25d766c?pvs=21)](https://www.notion.so/74aaf89ad94d4adf97ec19ccb25d766c?pvs=21)
+    [User stories](https://www.notion.so/74aaf89ad94d4adf97ec19ccb25d766c?pvs=21)
     
-    [[Activity log](https://www.notion.so/Activity-log-32ff79d3c79a47ccbf3745386cf1b2f4?pvs=21)](https://www.notion.so/Activity-log-32ff79d3c79a47ccbf3745386cf1b2f4?pvs=21)
+    [Activity log](https://www.notion.so/Activity-log-32ff79d3c79a47ccbf3745386cf1b2f4?pvs=21)
     
-    [[QA / Testing](https://www.notion.so/618d7904fa434c7f90cd8c893ced20ac?pvs=21)](https://www.notion.so/618d7904fa434c7f90cd8c893ced20ac?pvs=21)
+    [QA / Testing](https://www.notion.so/618d7904fa434c7f90cd8c893ced20ac?pvs=21)
     
