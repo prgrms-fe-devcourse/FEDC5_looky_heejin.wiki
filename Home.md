@@ -1,6 +1,6 @@
-# 팀 looky
+# Team looky
 
-로고 이미지
+![logo](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/assets/90549862/ceb789a7-3811-4231-b705-1016345d7fbb)
 
 ### [서비스 주소](https://www.looky.kr/)
 
