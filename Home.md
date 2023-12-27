@@ -28,3 +28,6 @@ git clone https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin.git && cd FE
 npm install
 npm run dev
 ```
+
+## 팀 문화 & 컨벤션
+[Convention 위키](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/wiki/Convention)
