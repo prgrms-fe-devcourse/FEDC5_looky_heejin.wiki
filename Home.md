@@ -6,7 +6,9 @@
 
 ---
 
-look here! looky팀 입니다.
+### ***LOOK HERE LOOKYS! SHOW YOUR FASHION.***
+
+안녕하세요. look here! looky팀 석주, 수영, 원주, 민호입니다.
 
 개인의 개성이 패션을 통해 표현되는 세상에서 looky는 그에 걸맞는 SNS 서비스가 필요하다고 생각하였습니다. 기존에 다양한 주제와 다양한 사람들이 어우러져 있는 SNS와는 다르게 패션에 관심있는 사람들을 타겟으로 한 SNS 서비스입니다.
 
