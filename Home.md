@@ -1,4 +1,6 @@
-# Team looky
+# <img alt="looky favicon" src="https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/assets/90549862/95f8fe98-e97b-4faa-a320-89c5de53cb5c" width="30rem" height="30rem" /> Team looky
+
+<!--![favicon (1)](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/assets/90549862/95f8fe98-e97b-4faa-a320-89c5de53cb5c)-->
 
 ![logo](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/assets/90549862/ceb789a7-3811-4231-b705-1016345d7fbb)
 
