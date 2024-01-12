@@ -17,7 +17,7 @@
 | 언어 | TypeScript |
 | --- | --- |
 | 라이브러리 | React |
-| 상태관리 | Redux, Tanstackquery |
+| 상태관리 | Redux-toolkit, Tanstackquery |
 | 번들러 | Vite |
 | 스타일링 | css, styled components, tailwind UI |
 | 협업 툴 | Notion, Slack, Discord, Github |
