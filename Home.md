@@ -4,8 +4,8 @@
 
 ![logo](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/assets/90549862/ceb789a7-3811-4231-b705-1016345d7fbb)
 
-### [서비스 주소](https://www.looky.kr/)
-
+### [메인 서비스 주소](https://www.looky.kr/)
+##### [도메인 만료 시 서비스 주소](https://looky-working.vercel.app/)
 ---
 
 ### ***LOOK HERE LOOKYS! SHOW YOUR FASHION.***
@@ -17,9 +17,9 @@
 사용자들은 패션에 관심이 많은 사람들의 SNS를 확인하며 패션에 대한 욕구를 충족시킬 수 있습니다. 광고주는 패션이라는 확정된 주제로 광고를 하여 효율적인 광고를 진행할 수 있습니다.
 
 ## 팀원 소개
-
-|     [김석주](https://github.com/SoJuSo)     |     [신수영](https://github.com/joyswim)     |     [오원주](https://github.com/OhWonJu)     |     [황민호](https://github.com/hellosonic-r)     |
+|     팀장 & COO |    CFO     |     CTO     |     CAO     |
 | :-----------------------------------------: | :------------------------------------------: | :------------------------------------------: | :-----------------------------------------------: |
+|     [김석주](https://github.com/SoJuSo)     |     [신수영](https://github.com/joyswim)     |     [오원주](https://github.com/OhWonJu)     |     [황민호](https://github.com/hellosonic-r)     |
 |             asdfg7123@gmail.com             |            joyswim.dev@gmail.com             |             reopard506@gmail.com             |                hellommmh@gmail.com                |
 | <img src="https://github.com/SoJuSo.png" /> | <img src="https://github.com/joyswim.png" /> | <img src="https://github.com/OhWonJu.png" /> | <img src="https://github.com/hellosonic-r.png" /> |
 
@@ -30,6 +30,14 @@
 git clone https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin.git && cd FEDC5_looky_heejin
 npm install
 npm run dev
+```
+
+## 환경 변수 목록
+```
+VITE_BASE_URL=
+VITE_CRYPTO_KEY=
+VITE_ADMIN_EMAIL=
+VITE_ADMIN_PASSWORD=
 ```
 
 ## 팀 문화 & 컨벤션
