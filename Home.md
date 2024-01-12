@@ -17,7 +17,7 @@
 사용자들은 패션에 관심이 많은 사람들의 SNS를 확인하며 패션에 대한 욕구를 충족시킬 수 있습니다. 광고주는 패션이라는 확정된 주제로 광고를 하여 효율적인 광고를 진행할 수 있습니다.
 
 ## 팀원 소개
-|     팀장 & COO |    CFO     |     CTO     |     CAO     |
+|     팀장 & COO |    CKO     |     CTO     |     CAO     |
 | :-----------------------------------------: | :------------------------------------------: | :------------------------------------------: | :-----------------------------------------------: |
 |     [김석주](https://github.com/SoJuSo)     |     [신수영](https://github.com/joyswim)     |     [오원주](https://github.com/OhWonJu)     |     [황민호](https://github.com/hellosonic-r)     |
 |             asdfg7123@gmail.com             |            joyswim.dev@gmail.com             |             reopard506@gmail.com             |                hellommmh@gmail.com                |
