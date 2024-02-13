@@ -25,6 +25,10 @@
 | <img src="https://github.com/SoJuSo.png" /> | <img src="https://github.com/joyswim.png" /> | <img src="https://github.com/OhWonJu.png" /> | <img src="https://github.com/hellosonic-r.png" /> |
 
 ---
+## 최종 발표 영상
+[![Video Label](http://img.youtube.com/vi/HR5ErNUulTk/0.jpg)](https://www.youtube.com/watch?v=HR5ErNUulTk)
+
+---
 ## DEMO
 ### Auth
 [looky_auth_min-ezgif.com-gif-to-webm-converter.webm](https://github.com/prgrms-fe-devcourse/FEDC5_looky_heejin/assets/90549862/8103c540-f804-4c1b-8e02-7e5279b19e7b)
